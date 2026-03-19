@@ -1,6 +1,6 @@
 // GitHub repo where projects are stored and served via GitHub Pages
-export const GITHUB_OWNER = import.meta.env.VITE_GITHUB_OWNER || "your-org";
-export const GITHUB_REPO = import.meta.env.VITE_GITHUB_REPO || "dds-vibeshare";
+export const GITHUB_OWNER = import.meta.env.VITE_GITHUB_OWNER || "daendico_microsoft";
+export const GITHUB_REPO = import.meta.env.VITE_GITHUB_REPO || "dds-vibehub";
 export const GITHUB_BRANCH = "gh-pages";
 
 // Enable demo mode for local preview without GitHub credentials
